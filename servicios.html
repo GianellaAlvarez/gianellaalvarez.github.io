@@ -3,13 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Servicios y Precios — Gianella Studio</title>
+  <title>Servicios y Tarifas — Gianella Studio</title>
+  <meta name="description" content="Planes y tarifas de diseño web: Landing Page desde 100€, Web Corporativa desde 180€ y Tienda Online por WhatsApp desde 250€. Pago único sin cuotas mensuales." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Cabecera de Gianella Studio -->
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="brand">
@@ -22,7 +24,7 @@
         <a href="proyectos.html">Proyectos</a>
         <a href="sobre-mi.html">Sobre mí</a>
         <a href="servicios.html" class="active">Servicios</a>
-        <a href="index.html#contacto">Contacto</a>
+        <a href="#contacto">Contacto</a>
       </nav>
 
       <div class="nav-right">
@@ -35,106 +37,317 @@
   </header>
 
   <main>
-    <section class="page-top">
+    <!-- 1. PLANES Y TARIFAS -->
+    <section class="section srv-top-section" id="planes">
       <div class="container">
-        <span class="soft-blue-pill">Modalidades y tarifas</span>
-        <h1>Qué incluye cada servicio</h1>
-        <p>Pagas una sola vez por el diseño y desarrollo de tu web. Sin cuotas mensuales obligatorias ni permanencias.</p>
+        <div class="srv-head">
+          <span class="srv-kicker">Planes y tarifas</span>
+          <h1>Elige la solución para tu negocio.</h1>
+          <p>Estos planes son un punto de partida. Cada proyecto se concreta mediante un presupuesto personalizado.</p>
+        </div>
+
+        <div class="srv-plans-grid">
+          <!-- Plan 01: Landing Page -->
+          <article class="srv-plan-card" id="landing">
+            <span class="srv-plan-num">01 / LANDING PAGE</span>
+            <h2>Landing Page</h2>
+            <div class="srv-plan-price">100 € <small>/ pago único</small></div>
+            <p class="srv-plan-desc">
+              Una página atractiva y directa para presentar tu negocio y facilitar el contacto con tus clientes.
+            </p>
+            <h3>¿Qué incluye?</h3>
+            <ul class="srv-check-list">
+              <li>Una página con hasta 4-5 secciones.</li>
+              <li>Diseño personalizado.</li>
+              <li>Presentación del negocio y sus servicios.</li>
+              <li>Información de contacto y horarios.</li>
+              <li>Botón directo a WhatsApp.</li>
+              <li>Enlaces a redes sociales.</li>
+              <li>Adaptación a móvil, tablet y ordenador.</li>
+              <li>Optimización básica de imágenes y SEO.</li>
+              <li>Publicación de la web.</li>
+            </ul>
+            <button type="button" class="btn-outline-pill srv-plan-btn" data-open-quote="Landing Page (Desde 100€)">
+              Me interesa este plan
+            </button>
+          </article>
+
+          <!-- Plan 02: Web Corporativa -->
+          <article class="srv-plan-card featured" id="corporativa">
+            <span class="srv-popular-tag">Una opción muy completa</span>
+            <span class="srv-plan-num">02 / WEB CORPORATIVA</span>
+            <h2>Web Corporativa</h2>
+            <div class="srv-plan-price">180 € <small>/ pago único</small></div>
+            <p class="srv-plan-desc">
+              Una web organizada en varias páginas para explicar quién eres, qué ofreces y cómo pueden encontrarte.
+            </p>
+            <h3>¿Qué incluye?</h3>
+            <ul class="srv-check-list">
+              <li>Entre 3 y 5 páginas independientes.</li>
+              <li>Diseño personalizado y coherente.</li>
+              <li>Inicio, servicios, sobre nosotros y contacto.</li>
+              <li>Galerías de imágenes.</li>
+              <li>Formulario de contacto, según el proyecto.</li>
+              <li>Integración de redes sociales.</li>
+              <li>Adaptación a todos los dispositivos.</li>
+              <li>Optimización básica de imágenes y SEO.</li>
+              <li>Publicación de la web.</li>
+            </ul>
+            <button type="button" class="btn-primary-pill srv-plan-btn" data-open-quote="Web Corporativa (Desde 180€)">
+              Me interesa este plan
+            </button>
+          </article>
+
+          <!-- Plan 03: Tienda Online -->
+          <article class="srv-plan-card" id="tienda">
+            <span class="srv-plan-num">03 / TIENDA ONLINE</span>
+            <h2>Tienda Online</h2>
+            <div class="srv-plan-price">250 € <small>/ pago único</small></div>
+            <p class="srv-plan-desc">
+              Muestra tus productos y permite que tus clientes preparen sus pedidos para enviarlos directamente por WhatsApp.
+            </p>
+            <h3>¿Qué incluye?</h3>
+            <ul class="srv-check-list">
+              <li>Catálogo visual de productos.</li>
+              <li>Organización por categorías.</li>
+              <li>Fichas o vistas de detalle.</li>
+              <li>Filtros para localizar productos.</li>
+              <li>Selección de productos y variantes.</li>
+              <li>Carrito o resumen del pedido.</li>
+              <li>Envío del pedido a WhatsApp.</li>
+              <li>Diseño adaptable a todos los dispositivos.</li>
+              <li>Publicación de la web.</li>
+            </ul>
+            <p class="srv-plan-note">
+              No incluye pagos online, pasarela de pago ni gestión automática de pedidos.
+            </p>
+            <button type="button" class="btn-outline-pill srv-plan-btn" data-open-quote="Tienda Online / WhatsApp (Desde 250€)">
+              Me interesa este plan
+            </button>
+          </article>
+        </div>
+
+        <div class="srv-callout">
+          <div>
+            <strong>¿Necesitas algo diferente?</strong>
+            <p>Si tu proyecto requiere otras funcionalidades, podemos estudiar una solución y preparar un presupuesto personalizado.</p>
+          </div>
+          <button type="button" class="btn-outline-pill" data-open-quote="Quiero información para mi web">
+            Consultar mi proyecto →
+          </button>
+        </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container detailed-services-list">
-        <!-- Plan 1 -->
-        <article id="landing" class="detail-plan-card">
-          <div class="detail-plan-head">
-            <div>
-              <span class="service-badge">Para empezar</span>
-              <h2>Landing Page</h2>
-              <p>Una sola página bien estructurada y rápida para presentar tu negocio, horarios, ubicación y contacto directo.</p>
-            </div>
-            <div class="price-tag-box">
-              <span>Desde</span>
-              <strong>90 €</strong>
-              <small>pago único</small>
-            </div>
-          </div>
+    <!-- 2. ASÍ TRABAJAREMOS (PROCESO) -->
+    <section class="section srv-band" id="proceso">
+      <div class="container">
+        <div class="srv-head">
+          <span class="srv-kicker">Así trabajaremos</span>
+          <h2>De tu idea a tu nueva web.</h2>
+          <p>Un proceso sencillo y transparente. Sabrás qué ocurre en cada etapa.</p>
+        </div>
 
-          <ul class="service-list two-cols">
-            <li>✓ Diseño moderno 100 % adaptado a móvil, tablet y ordenador</li>
-            <li>✓ Hasta 4–5 secciones en una misma página fluida</li>
-            <li>✓ Botones directos a WhatsApp y mapa de ubicación</li>
-            <li>✓ Optimización básica de imágenes y velocidad de carga</li>
-            <li>✓ Publicación online lista para compartir con tus clientes</li>
-          </ul>
+        <div class="srv-steps-grid">
+          <article class="srv-step-card">
+            <span class="srv-step-num">01</span>
+            <h3>Cuéntame tu idea</h3>
+            <p>Hablamos de tu negocio, tus objetivos, el estilo que buscas y las funciones que necesitas.</p>
+          </article>
 
-          <button type="button" class="btn-outline-pill" data-open-quote="Landing Page (Desde 90€)">
-            Solicitar Landing Page →
-          </button>
-        </article>
+          <article class="srv-step-card">
+            <span class="srv-step-num">02</span>
+            <h3>Propuesta y presupuesto</h3>
+            <p>Te recomiendo el plan adecuado y envío el alcance, precio final y plazo estimado.</p>
+          </article>
 
-        <!-- Plan 2 -->
-        <article id="corporativa" class="detail-plan-card featured">
-          <span class="popular-pill">Más popular</span>
-          <div class="detail-plan-head">
-            <div>
-              <span class="service-badge badge-blue">Recomendada</span>
-              <h2>Web Corporativa Multipágina</h2>
-              <p>Un sitio web completo dividido en varias páginas independientes (como la web del restaurante o la heladería) para explicar a fondo tus servicios o carta.</p>
-            </div>
-            <div class="price-tag-box">
-              <span>Desde</span>
-              <strong>150 €</strong>
-              <small>pago único</small>
-            </div>
-          </div>
+          <article class="srv-step-card">
+            <span class="srv-step-num">03</span>
+            <h3>Diseño y desarrollo</h3>
+            <p>Con el presupuesto aceptado y el pago inicial realizado, comienzo a construir tu web.</p>
+          </article>
 
-          <ul class="service-list two-cols">
-            <li>✓ Todo lo incluido en la Landing Page</li>
-            <li>✓ Estructura de 3 a 5 páginas separadas (Inicio, Carta/Servicios, Nosotros, Contacto)</li>
-            <li>✓ Filtros interactivos de platos, sabores o equipamiento</li>
-            <li>✓ Formulario ordenado conectado directo a tu WhatsApp</li>
-            <li>✓ Animaciones suaves y enlaces a redes sociales y reseñas</li>
-          </ul>
+          <article class="srv-step-card">
+            <span class="srv-step-num">04</span>
+            <h3>Revisión y ajustes</h3>
+            <p>Revisas una versión de prueba y realizamos las dos rondas de ajustes menores incluidas.</p>
+          </article>
 
-          <button type="button" class="btn-primary-pill" data-open-quote="Web Corporativa (Desde 150€)">
-            Pedir Web Corporativa →
-          </button>
-        </article>
+          <article class="srv-step-card">
+            <span class="srv-step-num">05</span>
+            <h3>Entrega y publicación</h3>
+            <p>Tras tu aprobación y el pago restante, publico y entrego la versión final.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <!-- Plan 3 -->
-        <article id="tienda" class="detail-plan-card">
-          <div class="detail-plan-head">
-            <div>
-              <span class="service-badge">Sin comisiones</span>
-              <h2>Tienda Online / Catálogo WhatsApp</h2>
-              <p>Tienda ligera (como la web de la florería) donde tus clientes eligen variantes y envían su cesta lista a tu móvil sin registros.</p>
-            </div>
-            <div class="price-tag-box">
-              <span>Desde</span>
-              <strong>200 €</strong>
-              <small>pago único</small>
-            </div>
-          </div>
+    <!-- 3. FORMAS DE PAGO -->
+    <section class="section" id="pagos">
+      <div class="container">
+        <div class="srv-head">
+          <span class="srv-kicker">Formas de pago</span>
+          <h2>Elige cómo quieres pagar.</h2>
+          <p>Las condiciones quedarán reflejadas en el presupuesto que aceptes.</p>
+        </div>
 
-          <ul class="service-list two-cols">
-            <li>✓ Catálogo visual filtrable por categorías con vista rápida</li>
-            <li>✓ Selector de tamaños, colores o variantes con precio dinámico</li>
-            <li>✓ Cesta de compra persistente sin obligar a crear cuentas</li>
-            <li>✓ Resumen automático del pedido enviado directo a WhatsApp</li>
-            <li>✓ Cero comisiones por venta ni cuotas de plataforma</li>
-          </ul>
+        <div class="srv-payments-grid">
+          <article class="srv-payment-card">
+            <strong>50 % + 50 %</strong>
+            <h3>Pago dividido</h3>
+            <p>
+              El primer 50 % se abona al aceptar el presupuesto y reservar el inicio del proyecto. El 50 % restante se paga cuando la web esté terminada y revisada, antes de la entrega y publicación definitiva.
+            </p>
+          </article>
 
-          <button type="button" class="btn-outline-pill" data-open-quote="Tienda / Catálogo WhatsApp (Desde 200€)">
-            Consultar Tienda Online →
-          </button>
-        </article>
+          <article class="srv-payment-card">
+            <strong>100 %</strong>
+            <h3>Pago completo</h3>
+            <p>
+              Si lo prefieres, puedes abonar el importe total al aceptar el presupuesto, antes de comenzar el desarrollo.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <div class="domain-note-box">
-          <h3>¿Cómo funciona el dominio y el mantenimiento?</h3>
+    <!-- 4. INFORMACIÓN IMPORTANTE -->
+    <section class="section srv-band" id="condiciones">
+      <div class="container">
+        <div class="srv-head">
+          <span class="srv-kicker">Información importante</span>
+          <h2>Todo claro desde el principio.</h2>
+          <p>Algunos detalles que debes conocer antes de contratar tu web.</p>
+        </div>
+
+        <div class="srv-infos-grid">
+          <article class="srv-info-card">
+            <div class="srv-info-icon" aria-hidden="true">🌐</div>
+            <h3>Dominio</h3>
+            <p>Si ya tienes uno, lo conectamos sin problema. Si no, te ayudo a registrar el tuyo a tu nombre (su coste anual suele ser de unos 10-15 €).</p>
+          </article>
+
+          <article class="srv-info-card">
+            <div class="srv-info-icon" aria-hidden="true">☁️</div>
+            <h3>Alojamiento gratuito</h3>
+            <p>Publico tu web en alojamiento estático gratuito (como Cloudflare Pages), rápido, seguro (HTTPS) y sin cuotas mensuales para este tipo de páginas.</p>
+          </article>
+
+          <article class="srv-info-card">
+            <div class="srv-info-icon" aria-hidden="true">🔄</div>
+            <h3>Sin mantenimiento incluido</h3>
+            <p>No hay cuotas mensuales ni seguimiento continuo tras la entrega. Si en el futuro necesitas actualizar textos, fotos o precios, se presupuesta aparte.</p>
+          </article>
+
+          <article class="srv-info-card">
+            <div class="srv-info-icon" aria-hidden="true">✏️</div>
+            <h3>Revisiones</h3>
+            <p>Antes de publicar hacemos hasta dos rondas de ajustes para pulir textos, fotos o detalles de diseño hasta que quede a tu gusto. Cambios mayores se presupuestan aparte.</p>
+          </article>
+
+          <article class="srv-info-card">
+            <div class="srv-info-icon" aria-hidden="true">⏱️</div>
+            <h3>Plazos claros</h3>
+            <p>Una web sencilla suele estar lista en 5-7 días laborables desde que tenemos los materiales. Confirmaremos la fecha exacta en tu presupuesto.</p>
+          </article>
+
+          <article class="srv-info-card">
+            <div class="srv-info-icon" aria-hidden="true">➕</div>
+            <h3>Ampliaciones futuras:</h3>
+            <p>Tu web puede crecer contigo, si en el futuro quieres añadir más páginas o secciones nuevas, las preparamos a medida.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MATERIALES NECESARIOS -->
+    <section class="section" id="materiales">
+      <div class="container srv-materials-grid">
+        <div class="srv-materials-copy">
+          <span class="srv-kicker">Antes de empezar</span>
+          <h2>¿Qué necesito de tu parte?</h2>
           <p>
-            La web se entrega publicada y lista para usar sin cuotas mensuales. Si quieres usar un dominio propio (como <em>tunegocio.es</em>), te ayudo a conectarlo sin coste extra; tú solo abonas el coste anual del dominio al proveedor (aprox. 10–15 €/año). Si más adelante necesitas actualizar fotos o textos, puedes pedir cambios puntuales sin compromiso.
+            Para que tu web refleje tu negocio, necesitaremos reunir algunos materiales. No hace falta tenerlo todo listo desde el primer día: podemos organizarlo juntos.
           </p>
+        </div>
+
+        <div class="srv-materials-panel">
+          <strong>Materiales habituales</strong>
+          <ul>
+            <li>Nombre y descripción del negocio.</li>
+            <li>Logotipo, si ya tienes uno.</li>
+            <li>Textos e información que quieras mostrar.</li>
+            <li>Fotografías de productos, servicios o instalaciones.</li>
+            <li>Datos de contacto, horarios y ubicación.</li>
+            <li>Enlaces a tus redes sociales.</li>
+            <li>Ejemplos o referencias visuales que te gusten.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PREGUNTAS FRECUENTES -->
+    <section class="section srv-band" id="faq">
+      <div class="container">
+        <div class="srv-head">
+          <span class="srv-kicker">Resolvemos tus dudas</span>
+          <h2>Preguntas frecuentes.</h2>
+          <p>Si tienes otra pregunta, puedes escribirme antes de comenzar.</p>
+        </div>
+
+        <div class="srv-faq-list">
+          <details>
+            <summary>¿Cuánto tarda en estar lista mi página web?</summary>
+            <p>Depende del tipo de proyecto, su complejidad y de cuándo recibamos los materiales. Una web sencilla puede necesitar aproximadamente 5-7 días laborables. El plazo concreto se confirmará en el presupuesto.</p>
+          </details>
+
+          <details>
+            <summary>¿La web se verá bien en móviles?</summary>
+            <p>Sí. Todos los proyectos se preparan para adaptarse a móviles, tablets y ordenadores.</p>
+          </details>
+
+          <details>
+            <summary>¿Puedo pedir cambios después de la entrega?</summary>
+            <p>Sí. Al ser webs estáticas no requieren mantenimiento técnico mensual, pero si más adelante quieres cambiar precios, fotos, horarios o añadir secciones, puedes escribirme y te paso presupuesto según el cambio que necesites.</p>
+          </details>
+
+          <details>
+            <summary>¿La tienda online permite cobrar con tarjeta?</summary>
+            <p>No. El plan Tienda Online permite preparar un pedido y enviarlo por WhatsApp. Los pagos online, la pasarela de pago y la gestión automática de pedidos no están incluidos.</p>
+          </details>
+
+          <details>
+            <summary>¿Tengo que proporcionar textos y fotografías?</summary>
+            <p>Lo habitual es que el cliente facilite la información y las fotografías de su negocio. Si necesitas ayuda con la redacción o creación de contenido, podemos valorarlo aparte.</p>
+          </details>
+
+          <details>
+            <summary>¿Puedo utilizar un dominio que ya tengo?</summary>
+            <p>Sí. Puedo ayudarte a conectarlo con la web. El dominio debe estar registrado a tu nombre y su renovación corre por tu cuenta.</p>
+          </details>
+
+          <details>
+            <summary>¿Qué pasa si no sé qué plan elegir?</summary>
+            <p>Cuéntame qué hace tu negocio y qué quieres conseguir. Te recomendaré la opción que mejor se adapte a tus necesidades.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. BANNER FINAL DE CIERRE -->
+    <section id="contacto" class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-left">
+            <span class="cta-icon">🚀</span>
+            <div>
+              <h2>¿Hacemos realidad tu idea?</h2>
+              <p>Cuéntame qué tienes en mente. Hablaremos de tu negocio y encontraremos la solución web que mejor encaje contigo.</p>
+            </div>
+          </div>
+          <button type="button" class="btn-white-pill" data-open-quote="Quiero información para mi web">
+            Hablar por WhatsApp →
+          </button>
         </div>
       </div>
     </section>
@@ -147,31 +360,50 @@
         <a href="index.html">Inicio</a>
         <a href="proyectos.html">Proyectos</a>
         <a href="sobre-mi.html">Sobre mí</a>
+        <a href="servicios.html">Servicios</a>
       </div>
     </div>
   </footer>
 
-  <!-- Modal compartido -->
+  <!-- MODAL DE CONTACTO DIRECTO -->
   <div class="modal-backdrop" id="contact-backdrop"></div>
   <div class="modal-card" id="contact-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="contact-title">
     <button type="button" class="modal-close" id="close-contact" aria-label="Cerrar formulario">✕</button>
     <span class="eyebrow">Contacto directo</span>
     <h3 id="contact-title">Hablemos de tu proyecto</h3>
     <p class="modal-sub">Completa los datos y se abrirá WhatsApp con tu consulta lista.</p>
+
     <form id="portfolio-form" class="quote-form" novalidate>
-      <label>Tu nombre *<input type="text" id="q-name" placeholder="Ej. Laura Gómez" required /></label>
-      <label>Tu negocio o sector<input type="text" id="q-business" placeholder="Ej. Restaurante, floristería..." /></label>
-      <label>Tipo de web que buscas
+      <label>
+        Tu nombre *
+        <input type="text" id="q-name" placeholder="Ej. Laura Gómez" required />
+      </label>
+
+      <label>
+        Tu negocio o sector
+        <input type="text" id="q-business" placeholder="Ej. Restaurante, floristería, cafetería..." />
+      </label>
+
+      <label>
+        Tipo de web que buscas
         <select id="q-type">
-          <option value="Landing Page (Desde 90€)">Landing Page (Desde 90€)</option>
-          <option value="Web Corporativa (Desde 150€)">Web Corporativa (Desde 150€)</option>
-          <option value="Tienda / Catálogo WhatsApp (Desde 200€)">Tienda / Catálogo WhatsApp (Desde 200€)</option>
+          <option value="Landing Page (Desde 100€)">Landing Page (Desde 100€)</option>
+          <option value="Web Corporativa (Desde 180€)">Web Corporativa (Desde 180€)</option>
+          <option value="Tienda Online / WhatsApp (Desde 250€)">Tienda Online / WhatsApp (Desde 250€)</option>
           <option value="Quiero información para mi web">Aún no lo tengo claro</option>
         </select>
       </label>
-      <label>Mensaje<textarea id="q-msg" rows="3" placeholder="Cuéntame brevemente qué te gustaría lograr..."></textarea></label>
+
+      <label>
+        Mensaje
+        <textarea id="q-msg" rows="3" placeholder="Cuéntame brevemente qué te gustaría lograr con tu web..."></textarea>
+      </label>
+
       <p class="form-error" id="q-error" aria-live="polite"></p>
-      <button type="submit" class="btn-whatsapp-full">Enviar por WhatsApp →</button>
+
+      <button type="submit" class="btn-whatsapp-full">
+        Enviar por WhatsApp →
+      </button>
     </form>
   </div>
 
