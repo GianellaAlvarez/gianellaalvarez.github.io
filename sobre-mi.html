@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sobre mí — Gianella Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-code">&lt;/&gt;</span>
+        <strong>Gianella</strong><span>Studio</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="sobre-mi.html" class="active">Sobre mí</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-right">
+        <button type="button" class="btn-nav-cta" id="open-contact-modal">
+          ✉ Contactar
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-top">
+      <div class="container">
+        <span class="soft-blue-pill">Conóceme un poco más</span>
+        <h1>Diseño limpio, código ordenado y trato cercano.</h1>
+        <p>Soy Gianella, estudiante de Desarrollo de Aplicaciones Web (DAW) en Asturias, y ayudo a negocios y emprendedores a tener su propia web sin complicaciones técnicas.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-page-grid">
+        <div class="about-story">
+          <h2>Mi enfoque de trabajo</h2>
+          <p>
+            Me apasiona unir la parte visual del diseño con el desarrollo front-end para crear páginas web que no solo se vean bonitas, sino que sean rápidas, claras y realmente útiles para conseguir clientes.
+          </p>
+          <p>
+            Muchos negocios locales necesitan mostrar sus servicios, carta o catálogo de forma profesional en el móvil, pero sin depender de plataformas complejas ni pagar cuotas mensuales elevadas. Por eso diseño webs a medida, ligeras y conectadas directamente a tu WhatsApp.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <strong>🎯 Claridad visual</strong>
+              <p>Estructuras limpias para que tus clientes encuentren lo que buscan en segundos.</p>
+            </div>
+            <div class="pillar-card">
+              <strong>📱 Adaptado a móvil</strong>
+              <p>Cada botón, texto e imagen se ajusta a pantallas pequeñas donde ocurre la mayoría de visitas.</p>
+            </div>
+            <div class="pillar-card">
+              <strong>🤝 Trato directo</strong>
+              <p>Hablamos sin tecnicismos y te envío enlaces reales para que pruebes tu web antes de publicarla.</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="about-sidebar">
+          <div class="sidebar-box">
+            <h3>Ficha rápida</h3>
+            <ul>
+              <li><strong>Ubicación:</strong> Asturias, España</li>
+              <li><strong>Formación:</strong> Desarrollo de Aplicaciones Web (DAW)</li>
+              <li><strong>Tecnologías:</strong> HTML5, CSS3, JavaScript, Git/GitHub</li>
+              <li><strong>Entrega habitual:</strong> 5 a 7 días</li>
+            </ul>
+            <a href="proyectos.html" class="btn-primary-pill full-btn">Ver mis proyectos →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Gianella Studio</strong> · Diseñando la web que necesitas</div>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="servicios.html">Servicios</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal compartido -->
+  <div class="modal-backdrop" id="contact-backdrop"></div>
+  <div class="modal-card" id="contact-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="contact-title">
+    <button type="button" class="modal-close" id="close-contact" aria-label="Cerrar formulario">✕</button>
+    <span class="eyebrow">Contacto directo</span>
+    <h3 id="contact-title">Hablemos de tu proyecto</h3>
+    <p class="modal-sub">Completa los datos y se abrirá WhatsApp con tu consulta lista.</p>
+    <form id="portfolio-form" class="quote-form" novalidate>
+      <label>Tu nombre *<input type="text" id="q-name" placeholder="Ej. Laura Gómez" required /></label>
+      <label>Tu negocio o sector<input type="text" id="q-business" placeholder="Ej. Restaurante, floristería..." /></label>
+      <label>Tipo de web que buscas
+        <select id="q-type">
+          <option value="Landing Page (Desde 90€)">Landing Page (Desde 90€)</option>
+          <option value="Web Corporativa (Desde 150€)">Web Corporativa (Desde 150€)</option>
+          <option value="Tienda / Catálogo WhatsApp (Desde 200€)">Tienda / Catálogo WhatsApp (Desde 200€)</option>
+          <option value="Quiero información para mi web">Aún no lo tengo claro</option>
+        </select>
+      </label>
+      <label>Mensaje<textarea id="q-msg" rows="3" placeholder="Cuéntame brevemente qué te gustaría lograr..."></textarea></label>
+      <p class="form-error" id="q-error" aria-live="polite"></p>
+      <button type="submit" class="btn-whatsapp-full">Enviar por WhatsApp →</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

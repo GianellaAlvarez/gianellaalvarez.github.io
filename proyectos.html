@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos — Gianella Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-code">&lt;/&gt;</span>
+        <strong>Gianella</strong><span>Studio</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="proyectos.html" class="active">Proyectos</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="index.html#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-right">
+        <button type="button" class="btn-nav-cta" id="open-contact-modal">
+          ✉ Contactar
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="projects-section">
+      <div class="container">
+        <div class="projects-header">
+          <span class="soft-blue-pill">Portafolio completo</span>
+          <h1>Ideas hechas realidad</h1>
+          <p>Explora las distintas pantallas de cada proyecto o abre su demostración en vivo.</p>
+        </div>
+
+        <!-- Tu carrusel 3D curvo se renderiza aquí automáticamente -->
+        <div class="showcase-stack" id="showcase-stack"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Gianella Studio</strong> · Diseñando la web que necesitas</div>
+      <div class="footer-links">
+        <a href="index.html">Inicio</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="servicios.html">Servicios</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal compartido -->
+  <div class="modal-backdrop" id="contact-backdrop"></div>
+  <div class="modal-card" id="contact-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="contact-title">
+    <button type="button" class="modal-close" id="close-contact" aria-label="Cerrar formulario">✕</button>
+    <span class="eyebrow">Contacto directo</span>
+    <h3 id="contact-title">Hablemos de tu proyecto</h3>
+    <p class="modal-sub">Completa los datos y se abrirá WhatsApp con tu consulta lista.</p>
+    <form id="portfolio-form" class="quote-form" novalidate>
+      <label>Tu nombre *<input type="text" id="q-name" placeholder="Ej. Laura Gómez" required /></label>
+      <label>Tu negocio o sector<input type="text" id="q-business" placeholder="Ej. Restaurante, floristería..." /></label>
+      <label>Tipo de web que buscas
+        <select id="q-type">
+          <option value="Landing Page (Desde 90€)">Landing Page (Desde 90€)</option>
+          <option value="Web Corporativa (Desde 150€)">Web Corporativa (Desde 150€)</option>
+          <option value="Tienda / Catálogo WhatsApp (Desde 200€)">Tienda / Catálogo WhatsApp (Desde 200€)</option>
+          <option value="Quiero información para mi web">Aún no lo tengo claro</option>
+        </select>
+      </label>
+      <label>Mensaje<textarea id="q-msg" rows="3" placeholder="Cuéntame brevemente qué te gustaría lograr..."></textarea></label>
+      <p class="form-error" id="q-error" aria-live="polite"></p>
+      <button type="submit" class="btn-whatsapp-full">Enviar por WhatsApp →</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

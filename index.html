@@ -3,199 +3,407 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gianella.studio — Diseño y Desarrollo de Páginas Web</title>
-  <meta name="description" content="Sitios y sistemas web creados para comunicar mejor y organizar procesos. Diseño limpio, responsive y sin mantenimiento mensual." />
+  <title>Gianella Studio — Diseño y Desarrollo de Páginas Web</title>
+  <meta name="description" content="Diseño páginas web modernas, rápidas y adaptadas a móviles para hacer crecer tu negocio. Pago único, sin cuotas mensuales obligatorias." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Navegación flotante en cápsula -->
-  <header class="nav-wrap">
-    <nav class="floating-nav" aria-label="Navegación principal">
-      <a href="#inicio" class="brand">
-        <span class="brand-dot"></span>
-        <strong>Gianella</strong><span>.studio</span>
+  <!-- Cabecera limpia -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-code">&lt;/&gt;</span>
+        <strong>Gianella</strong><span>Studio</span>
       </a>
 
-      <div class="nav-links" id="nav-links">
-        <a href="#proyectos">Proyectos</a>
-        <a href="#servicios">Tarifas</a>
-        <a href="#proceso">Proceso</a>
-      </div>
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
 
       <div class="nav-right">
         <button type="button" class="btn-nav-cta" id="open-contact-modal">
-          Contactar
+          ✉ Contactar
         </button>
         <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
       </div>
-    </nav>
+    </div>
   </header>
 
   <main id="inicio">
-    <!-- HERO LIMPIO Y CON CARÁCTER -->
+    <!-- 1. HERO A PANTALLA COMPLETA -->
     <section class="hero">
-      <div class="ambient-glow glow-indigo" aria-hidden="true"></div>
-      <div class="ambient-glow glow-warm" aria-hidden="true"></div>
+      <div class="ambient-glow glow-blue-1" aria-hidden="true"></div>
+      <div class="ambient-glow glow-blue-2" aria-hidden="true"></div>
 
-      <div class="container hero-center">
-        <div class="status-pill">
-          <span class="pulse-dot"></span>
-          Disponible para nuevos proyectos · Entrega en 5–7 días
+      <div class="hero-container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            Diseño y desarrollo web
+          </div>
+
+          <h1>
+            Tu negocio merece<br />
+            una web que esté<br />
+            <span class="blue-accent">
+              a su
+              <span class="altura-wrap">
+                altura.
+                <svg class="hand-underline" viewBox="0 0 240 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path
+                    d="M3 11.5C68 7.5 168 6.5 234 8.5L74 16.5C122 15.2 172 15.2 214 16.8"
+                    stroke="#2563EB"
+                    stroke-width="3.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+            </span>
+          </h1>
+
+          <p class="hero-lead">
+            Creo páginas web modernas, rápidas y adaptadas a móviles para hacer crecer tu negocio.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#proyecto-destacado" class="btn-primary-pill">Ver mis proyectos ↓</a>
+            <button type="button" class="btn-outline-pill" data-open-quote="Consulta general">
+              Hablemos de tu proyecto →
+            </button>
+          </div>
         </div>
 
-        <h1>
-          Diseño páginas web claras que hacen <em>crecer</em> tu negocio.
-        </h1>
+        <div class="hero-visual">
+          <div class="laptop-stage">
+            <div class="laptop-backdrop-blob" aria-hidden="true"></div>
 
-        <p class="hero-lead">
-          Sitios rápidos, adaptados al móvil y listos para recibir clientes por WhatsApp. Pago único, sin cuotas mensuales obligatorias ni complicaciones técnicas.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#proyectos" class="btn-dark-pill">Ver proyectos realizados</a>
-          <button type="button" class="btn-light-pill" data-open-quote="Consulta general">
-            Pedir presupuesto
-          </button>
+            <!-- Tu imagen del ordenador -->
+            <img
+              src="./img/laptop-hero.png"
+              alt="Diseño web en ordenador portátil"
+              class="hero-laptop-img"
+            />
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECCIÓN DE PROYECTOS ESTILO NEXBLOQ (Carrusel curvo 3D en PC + Flechas/Puntos en móvil) -->
-    <section id="proyectos" class="projects-section">
+    <!-- 2. PROYECTO DESTACADO -->
+    <section id="proyecto-destacado" class="section">
       <div class="container">
-        <div class="projects-header">
-          <span class="blue-pill">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-              <rect x="3" y="3" width="18" height="18" rx="3"></rect>
-              <line x1="3" y1="9" x2="21" y2="9"></line>
+        <div class="featured-project-card">
+          <div class="featured-media">
+            <div class="browser-window">
+              <div class="browser-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <img
+                src="./img-restaurante/carta.png"
+                alt="Carta interactiva del restaurante El Fogón de Teresa"
+              />
+            </div>
+            <div class="floating-badge-icon" aria-hidden="true">🍽️</div>
+          </div>
+
+          <div class="featured-content">
+            <span class="soft-blue-pill">★ Proyecto destacado</span>
+            <h2>El Fogón de Teresa</h2>
+            <p>
+              Sitio web multipágina completo para restaurante casero con carta interactiva por categorías, visor dinámico de platos, historia del huerto y sistema de reservas conectado directo a WhatsApp.
+            </p>
+
+            <div class="tech-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Multipágina</span>
+            </div>
+
+            <div class="featured-buttons">
+              <a
+                href="https://gianellastudio.es/restaurante/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary-pill"
+              >
+                Visitar web →
+              </a>
+              <a href="proyectos.html" class="btn-outline-pill">
+                Ver más proyectos →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SOBRE MÍ RESUMIDO -->
+    <section id="sobre-mi" class="section">
+      <div class="container about-wide about-home-grid">
+        <div class="about-home-text">
+          <div class="blue-bar"></div>
+          <h2>Hola, soy Gianella 👋</h2>
+          <p>
+            Soy desarrolladora web en formación y me encanta transformar ideas en páginas web funcionales, atractivas y fáciles de usar.
+          </p>
+          <p>
+            Me gusta aprender cosas nuevas, cuidar los detalles y encontrar soluciones que realmente sean útiles para cada negocio.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-circle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="12" rx="2" />
+                  <path d="M2 20h20" />
+                </svg>
+              </span>
+              <span>Desarrollo web<br />y diseño</span>
+            </div>
+
+            <div class="highlight-item">
+              <span class="highlight-circle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10L12 5 2 10l10 5 10-5z" />
+                  <path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5" />
+                </svg>
+              </span>
+              <span>Estudiante de DAW</span>
+            </div>
+
+            <div class="highlight-item">
+              <span class="highlight-circle" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-6-5.4-6-10a6 6 0 1 1 12 0c0 4.6-6 10-6 10z" />
+                  <circle cx="12" cy="11" r="2.2" />
+                </svg>
+              </span>
+              <span>Asturias, España</span>
+            </div>
+          </div>
+
+          <a href="sobre-mi.html" class="btn-outline-pill">
+            Ver más sobre mí →
+          </a>
+        </div>
+
+        <div class="about-home-visual">
+          <div class="avatar-organic-wrap">
+            <img
+              src="./img/sobre-mi.png"
+              alt="Gianella diseñando páginas web"
+              class="avatar-organic-img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECNOLOGÍAS Y HERRAMIENTAS (Transparente + borde sutil + tooltip) -->
+    <section class="section" id="tecnologias">
+      <div class="container text-center">
+        <div class="blue-bar center"></div>
+        <h2>Tecnologías y herramientas</h2>
+        <p class="section-subtitle">Herramientas con las que trabajo para dar vida a tus ideas.</p>
+
+        <div class="tools-grid">
+          <!-- HTML5 -->
+          <div class="tool-card" data-tooltip="HTML5" aria-label="HTML5">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M6 28L4 3H28L26 28L16 31L6 28Z" fill="#E44D26"/>
+              <path d="M26 5H16V29.5L24 27L26 5Z" fill="#F16529"/>
+              <path d="M9.5 17.5L8.5 8H24L23.5 11H11.5L12 14.5H23L22 24L16 26L10 24L9.5 19H12.5L13 21.5L16 22.5L19 21.5L19.5 17.5H9.5Z" fill="white"/>
             </svg>
-            Proyectos
-          </span>
-          <h2>Ideas hechas realidad</h2>
-          <p>Sitios y sistemas creados para comunicar mejor y organizar procesos.</p>
-        </div>
+          </div>
 
-        <!-- Contenedor donde JS renderiza las tarjetas con carrusel curvo 3D -->
-        <div class="showcase-stack" id="showcase-stack"></div>
-      </div>
-    </section>
+          <!-- CSS3 -->
+          <div class="tool-card" data-tooltip="CSS3" aria-label="CSS3">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M6 28L4 3H28L26 28L16 31L6 28Z" fill="#1172B8"/>
+              <path d="M26 5H16V29.5L24 27L26 5Z" fill="#33AADD"/>
+              <path d="M19.5 17.5H9.5L9 14L17 11.5H9L8.5 8.5H24L23.5 12L17 14.5H23L22 24L16 26L10 24L9.5 19H12.5L13 21.5L16 22.5L19 21.5L19.5 17.5Z" fill="white"/>
+            </svg>
+          </div>
 
-    <!-- TARIFAS CLARAS -->
-    <section id="servicios" class="section section-soft">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Modalidades y precios</span>
-          <h2>Soluciones transparentes, sin cuotas mensuales</h2>
-          <p>Pagas una sola vez por el diseño y desarrollo. Tu web queda publicada y lista para compartir.</p>
-        </div>
+          <!-- JavaScript -->
+          <div class="tool-card" data-tooltip="JavaScript" aria-label="JavaScript">
+            <svg viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="4" width="24" height="24" rx="4" fill="#F7DF1E"/>
+              <path d="M13.5 22.2C13.9 22.9 14.4 23.4 15.2 23.4C16 23.4 16.5 23 16.5 21.8V14.5H18.8V21.9C18.8 24.3 17.4 25.4 15.3 25.4C13.5 25.4 12.4 24.4 11.8 23.2L13.5 22.2ZM20.5 22C21 22.8 21.7 23.4 22.9 23.4C23.9 23.4 24.5 22.9 24.5 22.2C24.5 21.4 23.8 21.1 22.7 20.6L22.1 20.3C20.4 19.6 19.3 18.7 19.3 16.8C19.3 15.1 20.6 13.8 22.7 13.8C24.2 13.8 25.2 14.3 26 15.6L24.2 16.7C23.8 16 23.3 15.7 22.7 15.7C21.9 15.7 21.5 16.2 21.5 16.8C21.5 17.5 22 17.8 23.1 18.3L23.7 18.6C25.7 19.4 26.8 20.3 26.8 22.2C26.8 24.3 25.2 25.4 22.9 25.4C20.7 25.4 19.3 24.3 18.6 23L20.5 22Z" fill="#0F172A"/>
+            </svg>
+          </div>
 
-        <div class="pricing-grid">
-          <article class="service-card">
-            <div>
-              <span class="service-badge">Para empezar</span>
-              <h3>Landing Page Esencial</h3>
-              <div class="service-price">
-                <strong>Desde 220 €</strong>
-                <span>pago único</span>
-              </div>
-              <p class="service-desc">Una sola página rápida y elegante con servicios, horarios, mapa y botón directo a WhatsApp.</p>
-              <ul class="service-list">
-                <li>✓ Diseño moderno 100 % responsive</li>
-                <li>✓ Botones estratégicos a WhatsApp</li>
-                <li>✓ Publicación y velocidad optimizada</li>
-              </ul>
-            </div>
-            <button type="button" class="btn-outline full-btn" data-open-quote="Landing Page Esencial">
-              Solicitar información
-            </button>
-          </article>
+          <!-- Integración WhatsApp -->
+          <div class="tool-card" data-tooltip="Integración WhatsApp" aria-label="Integración WhatsApp">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M16 4.5C9.65 4.5 4.5 9.65 4.5 16C4.5 18.15 5.09 20.16 6.12 21.88L4.5 27.5L10.28 25.92C11.96 26.91 13.91 27.5 16 27.5C22.35 27.5 27.5 22.35 27.5 16C27.5 9.65 22.35 4.5 16 4.5Z" fill="#25D366"/>
+              <path d="M21.45 19.25C21.22 19.89 20.11 20.48 19.56 20.56C19.07 20.63 18.45 20.66 17.77 20.44C17.36 20.31 16.83 20.13 16.16 19.84C13.33 18.62 11.48 15.77 11.34 15.58C11.2 15.39 10.19 14.05 10.19 12.66C10.19 11.27 10.92 10.59 11.18 10.31C11.44 10.03 11.75 9.96 11.94 9.96C12.13 9.96 12.32 9.96 12.48 9.97C12.66 9.98 12.9 9.9 13.13 10.46C13.37 11.04 13.94 12.43 14.01 12.57C14.08 12.71 14.13 12.88 14.03 13.07C13.94 13.26 13.89 13.38 13.75 13.54C13.61 13.71 13.45 13.91 13.33 14.04C13.19 14.18 13.04 14.33 13.21 14.62C13.37 14.9 13.94 15.83 14.78 16.58C15.86 17.54 16.77 17.84 17.05 17.98C17.34 18.12 17.5 18.1 17.67 17.91C17.84 17.72 18.38 17.08 18.57 16.8C18.76 16.52 18.95 16.56 19.21 16.66C19.47 16.75 20.86 17.44 21.14 17.58C21.43 17.72 21.62 17.79 21.69 17.91C21.76 18.03 21.76 18.6 21.45 19.25Z" fill="white"/>
+            </svg>
+          </div>
 
-          <article class="service-card featured">
-            <div>
-              <span class="service-badge badge-indigo">Más elegida</span>
-              <h3>Rediseño o Web Multipágina</h3>
-              <div class="service-price">
-                <strong>Desde 320 €</strong>
-                <span>pago único</span>
-              </div>
-              <p class="service-desc">Renuevo tu web antigua o creo un sitio dividido por secciones con filtros y formulario inteligente.</p>
-              <ul class="service-list">
-                <li>✓ Varias páginas o pestañas interactivas</li>
-                <li>✓ Filtros de carta, servicios o equipamiento</li>
-                <li>✓ Formulario ordenado conectado a WhatsApp</li>
-              </ul>
-            </div>
-            <button type="button" class="btn-dark-pill full-btn" data-open-quote="Rediseño o Web Multipágina">
-              Pedir presupuesto
-            </button>
-          </article>
+          <!-- Git -->
+          <div class="tool-card" data-tooltip="Git" aria-label="Git">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M27.3 14.6L17.4 4.7C16.6 3.9 15.4 3.9 14.6 4.7L12.5 6.8L15.1 9.4C15.7 9.2 16.4 9.3 16.9 9.8C17.4 10.3 17.5 11 17.3 11.6L19.8 14.1C20.4 13.9 21.1 14 21.6 14.5C22.3 15.2 22.3 16.3 21.6 17C20.9 17.7 19.8 17.7 19.1 17C18.6 16.5 18.5 15.7 18.7 15.1L16.4 12.8V19C16.6 19.1 16.8 19.2 16.9 19.4C17.6 20.1 17.6 21.2 16.9 21.9C16.2 22.6 15.1 22.6 14.4 21.9C13.7 21.2 13.7 20.1 14.4 19.4C14.6 19.2 14.8 19.1 15 19V12.7C14.8 12.6 14.6 12.5 14.4 12.3C13.9 11.8 13.8 11 14 10.4L11.4 7.8L4.7 14.6C3.9 15.4 3.9 16.6 4.7 17.4L14.6 27.3C15.4 28.1 16.6 28.1 17.4 27.3L27.3 17.4C28.1 16.6 28.1 15.4 27.3 14.6Z" fill="#F05032"/>
+            </svg>
+          </div>
 
-          <article class="service-card">
-            <div>
-              <span class="service-badge">Sin comisiones</span>
-              <h3>Catálogo con Carrito WhatsApp</h3>
-              <div class="service-price">
-                <strong>Desde 390 €</strong>
-                <span>pago único</span>
-              </div>
-              <p class="service-desc">Tienda ligera sin registros donde tus clientes eligen variantes y envían su pedido a tu móvil.</p>
-              <ul class="service-list">
-                <li>✓ Selector de tamaños y vista rápida</li>
-                <li>✓ Cesta persistente sin crear cuentas</li>
-                <li>✓ Cero comisiones por venta</li>
-              </ul>
-            </div>
-            <button type="button" class="btn-outline full-btn" data-open-quote="Catálogo con Carrito WhatsApp">
-              Consultar catálogo
-            </button>
-          </article>
+          <!-- GitHub -->
+          <div class="tool-card" data-tooltip="GitHub" aria-label="GitHub">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path fill-rule="evenodd" clip-rule="evenodd" d="M16 4C9.37 4 4 9.37 4 16C4 21.31 7.44 25.8 12.21 27.39C12.81 27.5 13.03 27.13 13.03 26.81C13.03 26.52 13.02 25.56 13.01 24.54C9.67 25.27 8.97 23.12 8.97 23.12C8.42 21.73 7.63 21.36 7.63 21.36C6.54 20.62 7.71 20.63 7.71 20.63C8.92 20.72 9.55 21.87 9.55 21.87C10.62 23.71 12.36 23.18 13.05 22.87C13.16 22.09 13.47 21.56 13.81 21.26C11.15 20.96 8.35 19.93 8.35 15.33C8.35 14.02 8.82 12.95 9.58 12.11C9.46 11.81 9.05 10.59 9.7 8.94C9.7 8.94 10.71 8.62 13 10.17C13.96 9.9 14.98 9.77 16 9.76C17.02 9.77 18.04 9.9 19 10.17C21.29 8.62 22.3 8.94 22.3 8.94C22.95 10.59 22.54 11.81 22.42 12.11C23.18 12.95 23.65 14.02 23.65 15.33C23.65 19.94 20.84 20.95 18.17 21.25C18.6 21.62 18.99 22.36 18.99 23.48C18.99 25.09 18.98 26.39 18.98 26.81C18.98 27.13 19.19 27.51 19.8 27.39C24.56 25.8 28 21.31 28 16C28 9.37 22.63 4 16 4Z" fill="#0F172A"/>
+            </svg>
+          </div>
+
+          <!-- Cloudflare Pages -->
+          <div class="tool-card" data-tooltip="Cloudflare Pages" aria-label="Cloudflare Pages">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M22.2 21.5H8.2C5.9 21.5 4 19.6 4 17.3C4 15.2 5.5 13.5 7.5 13.2C8.2 10.2 10.9 8 14.1 8C17.5 8 20.3 10.5 20.8 13.8C21.2 13.6 21.7 13.5 22.2 13.5C24.4 13.5 26.2 15.3 26.2 17.5C26.2 19.7 24.4 21.5 22.2 21.5Z" fill="#F38020"/>
+              <path d="M24.2 21.5H15.5L18.2 15.5C19.2 14.2 20.6 13.5 22.2 13.5C24.4 13.5 26.2 15.3 26.2 17.5C26.2 19.7 24.4 21.5 24.2 21.5Z" fill="#FAAD3F"/>
+            </svg>
+          </div>
+
+          <!-- VS Code -->
+          <div class="tool-card" data-tooltip="VS Code" aria-label="VS Code">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M22.5 4.5L11.8 14.3L6.8 10.5L4.5 11.7L9.5 16L4.5 20.3L6.8 21.5L11.8 17.7L22.5 27.5L27.5 25.1V6.9L22.5 4.5ZM22.5 21.6L15.1 16L22.5 10.4V21.6Z" fill="#007ACC"/>
+            </svg>
+          </div>
+
+          <!-- Diseño Responsive -->
+          <div class="tool-card" data-tooltip="Diseño Responsive" aria-label="Diseño Responsive">
+            <svg viewBox="0 0 32 32" fill="none">
+              <rect x="6" y="7" width="20" height="14" rx="2.5" stroke="#7C3AED" stroke-width="2.1" fill="none"/>
+              <path d="M3.5 23.5H28.5" stroke="#7C3AED" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <!-- SEO y Rendimiento -->
+          <div class="tool-card" data-tooltip="SEO y Rendimiento" aria-label="SEO y Rendimiento">
+            <svg viewBox="0 0 32 32" fill="none">
+              <circle cx="16" cy="16" r="10.5" stroke="#10B981" stroke-width="2.3"/>
+              <path d="M16 16L21.5 11" stroke="#10B981" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="16" cy="16" r="2" fill="#10B981"/>
+            </svg>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- PROCESO EN 3 PASOS -->
-    <section id="proceso" class="section">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Cómo trabajamos</span>
-          <h2>De tu idea a una web online en 3 pasos</h2>
+    <!-- 5. MIS SERVICIOS (100€, 180€ y 250€) -->
+    <section class="section" id="servicios">
+      <div class="container services-wide services-home-layout">
+        <div class="services-home-intro">
+          <div class="blue-bar"></div>
+          <h2>Mis servicios</h2>
+          <p>Soluciones web adaptadas a tus necesidades.</p>
+          <a href="servicios.html" class="link-detail">
+            Ver qué incluye cada plan
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
         </div>
 
-        <div class="steps-grid">
-          <article class="step-box">
-            <span class="step-num">01</span>
-            <h3>Me cuentas tu negocio</h3>
-            <p>Definimos qué necesitas mostrar y revisamos tus textos, horarios, ubicación y fotografías.</p>
-          </article>
+        <div class="services-home-cards">
+          <!-- Landing Page 100€ -->
+          <a href="servicios.html#landing" class="mini-service-card">
+            <div>
+              <div class="service-mini-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </div>
+              <h3>Landing Page</h3>
+              <p>Una página sencilla y efectiva para presentar tu negocio.</p>
+            </div>
+            <div class="mini-service-footer">
+              <span>Desde <strong>100€</strong></span>
+              <span class="arrow-dot">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </div>
+          </a>
 
-          <article class="step-box">
-            <span class="step-num">02</span>
-            <h3>Diseño y maquetación</h3>
-            <p>En pocos días te envío un enlace real para que pruebes tu web en tu propio teléfono antes de publicarla.</p>
-          </article>
+          <!-- Web Corporativa 180€ -->
+          <a href="servicios.html#corporativa" class="mini-service-card popular">
+            <span class="popular-pill">Más popular</span>
+            <div>
+              <div class="service-mini-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="3" width="7" height="7"></rect>
+                  <rect x="14" y="14" width="7" height="7"></rect>
+                  <rect x="3" y="14" width="7" height="7"></rect>
+                </svg>
+              </div>
+              <h3>Web Corporativa</h3>
+              <p>Una web completa para mostrar tus servicios y hacer crecer tu marca.</p>
+            </div>
+            <div class="mini-service-footer">
+              <span>Desde <strong>180€</strong></span>
+              <span class="arrow-dot">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </div>
+          </a>
 
-          <article class="step-box">
-            <span class="step-num">03</span>
-            <h3>Entrega lista para vender</h3>
-            <p>Conectamos tu dominio y tu WhatsApp para que empieces a recibir consultas desde el primer día.</p>
-          </article>
+          <!-- Tienda Online 250€ -->
+          <a href="servicios.html#tienda" class="mini-service-card">
+            <div>
+              <div class="service-mini-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+              </div>
+              <h3>Tienda Online</h3>
+              <p>Tu tienda en línea, lista para vender por WhatsApp.</p>
+            </div>
+            <div class="mini-service-footer">
+              <span>Desde <strong>250€</strong></span>
+              <span class="arrow-dot">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- BANNER FINAL DE CIERRE -->
-    <section class="section">
+    <!-- 6. BANNER FINAL DE CIERRE -->
+    <section id="contacto" class="section">
       <div class="container">
         <div class="cta-banner">
-          <div>
-            <h2>¿Listo para darle una web profesional a tu negocio?</h2>
-            <p>Escríbeme sin compromiso y te asesoro sobre qué estructura encaja mejor contigo.</p>
+          <div class="cta-left">
+            <span class="cta-icon">🚀</span>
+            <div>
+              <h2>¿Tienes un proyecto en mente?</h2>
+              <p>Hablemos y hagamos realidad tus ideas.</p>
+            </div>
           </div>
           <button type="button" class="btn-white-pill" data-open-quote="Quiero información para mi web">
-            Hablar por WhatsApp →
+            Contactar →
           </button>
         </div>
       </div>
@@ -204,16 +412,16 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div><strong>TuNombre.web</strong> · Diseño y Desarrollo Web</div>
+      <div><strong>Gianella Studio</strong> · Diseñando la web que necesitas</div>
       <div class="footer-links">
-        <a href="#proyectos">Proyectos</a>
-        <a href="#servicios">Tarifas</a>
-        <a href="#proceso">Proceso</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="sobre-mi.html">Sobre mí</a>
+        <a href="servicios.html">Servicios</a>
       </div>
     </div>
   </footer>
 
-  <!-- MODAL DE CONTACTO LIMPIO (Estilo Nexbloq + WhatsApp directo) -->
+  <!-- MODAL DE CONTACTO LIMPIO -->
   <div class="modal-backdrop" id="contact-backdrop"></div>
   <div class="modal-card" id="contact-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="contact-title">
     <button type="button" class="modal-close" id="close-contact" aria-label="Cerrar formulario">✕</button>
@@ -229,15 +437,15 @@
 
       <label>
         Tu negocio o sector
-        <input type="text" id="q-business" placeholder="Ej. Clínica dental, gimnasio, cafetería..." />
+        <input type="text" id="q-business" placeholder="Ej. Restaurante, floristería, cafetería..." />
       </label>
 
       <label>
         Tipo de web que buscas
         <select id="q-type">
-          <option value="Landing Page Esencial">Landing Page Esencial</option>
-          <option value="Rediseño o Web Multipágina">Rediseño o Web Multipágina</option>
-          <option value="Catálogo con Carrito WhatsApp">Catálogo con Carrito WhatsApp</option>
+          <option value="Landing Page (Desde 100€)">Landing Page (Desde 100€)</option>
+          <option value="Web Corporativa (Desde 180€)">Web Corporativa (Desde 180€)</option>
+          <option value="Tienda Online / WhatsApp (Desde 250€)">Tienda Online / WhatsApp (Desde 250€)</option>
           <option value="Quiero información para mi web">Aún no lo tengo claro</option>
         </select>
       </label>
