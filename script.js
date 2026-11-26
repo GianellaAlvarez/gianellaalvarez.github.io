@@ -9,7 +9,7 @@ const PORTFOLIO_PROJECTS = [
     type: "E-commerce ligero",
     tech: "Pedidos por WhatsApp",
     year: "2026",
-    demoUrl: "https://gianellaalvarez.github.io/floristeria/",
+    demoUrl: "https://https://gianellastudio.es/floristeria/",
     slides: [
       {
         label: "Portada",
@@ -42,7 +42,7 @@ const PORTFOLIO_PROJECTS = [
     type: "Landing page",
     tech: "Diseño y desarrollo",
     year: "2026",
-    demoUrl: "https://gianellaalvarez.github.io/gimnasio/",
+    demoUrl: "https://https://gianellastudio.es/gimnasio/",
     slides: [
       {
         label: "Portada",
@@ -75,7 +75,7 @@ const PORTFOLIO_PROJECTS = [
     type: "Web multipágina",
     tech: "Carta y reservas",
     year: "2026",
-    demoUrl: "https://gianellaalvarez.github.io/restaurante/",
+    demoUrl: "https://https://gianellastudio.es/restaurante/",
     slides: [
       {
         label: "Portada",
@@ -100,7 +100,7 @@ const PORTFOLIO_PROJECTS = [
     type: "Web multipágina",
     tech: "Diseño y desarrollo",
     year: "2026",
-    demoUrl: "https://gianellaalvarez.github.io/heladeria/",
+    demoUrl: "https://https://gianellastudio.es/heladeria/",
     slides: [
       {
         label: "Portada",
@@ -125,7 +125,7 @@ const PORTFOLIO_PROJECTS = [
     type: "Landing page",
     tech: "Diseño y desarrollo",
     year: "2026",
-    demoUrl: "https://gianellaalvarez.github.io/cafes",
+    demoUrl: "https://https://gianellastudio.es/cafes",
     slides: [
       {
         label: "Portada",
