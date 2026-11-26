@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gianella.studio — Diseño y Desarrollo de Páginas Web</title>
+  <meta name="description" content="Sitios y sistemas web creados para comunicar mejor y organizar procesos. Diseño limpio, responsive y sin mantenimiento mensual." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navegación flotante en cápsula -->
+  <header class="nav-wrap">
+    <nav class="floating-nav" aria-label="Navegación principal">
+      <a href="#inicio" class="brand">
+        <span class="brand-dot"></span>
+        <strong>Gianella</strong><span>.studio</span>
+      </a>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#servicios">Tarifas</a>
+        <a href="#proceso">Proceso</a>
+      </div>
+
+      <div class="nav-right">
+        <button type="button" class="btn-nav-cta" id="open-contact-modal">
+          Contactar
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO LIMPIO Y CON CARÁCTER -->
+    <section class="hero">
+      <div class="ambient-glow glow-indigo" aria-hidden="true"></div>
+      <div class="ambient-glow glow-warm" aria-hidden="true"></div>
+
+      <div class="container hero-center">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          Disponible para nuevos proyectos · Entrega en 5–7 días
+        </div>
+
+        <h1>
+          Diseño páginas web claras que hacen <em>crecer</em> tu negocio.
+        </h1>
+
+        <p class="hero-lead">
+          Sitios rápidos, adaptados al móvil y listos para recibir clientes por WhatsApp. Pago único, sin cuotas mensuales obligatorias ni complicaciones técnicas.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn-dark-pill">Ver proyectos realizados</a>
+          <button type="button" class="btn-light-pill" data-open-quote="Consulta general">
+            Pedir presupuesto
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE PROYECTOS ESTILO NEXBLOQ (Carrusel curvo 3D en PC + Flechas/Puntos en móvil) -->
+    <section id="proyectos" class="projects-section">
+      <div class="container">
+        <div class="projects-header">
+          <span class="blue-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+              <line x1="3" y1="9" x2="21" y2="9"></line>
+            </svg>
+            Proyectos
+          </span>
+          <h2>Ideas hechas realidad</h2>
+          <p>Sitios y sistemas creados para comunicar mejor y organizar procesos.</p>
+        </div>
+
+        <!-- Contenedor donde JS renderiza las tarjetas con carrusel curvo 3D -->
+        <div class="showcase-stack" id="showcase-stack"></div>
+      </div>
+    </section>
+
+    <!-- TARIFAS CLARAS -->
+    <section id="servicios" class="section section-soft">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Modalidades y precios</span>
+          <h2>Soluciones transparentes, sin cuotas mensuales</h2>
+          <p>Pagas una sola vez por el diseño y desarrollo. Tu web queda publicada y lista para compartir.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="service-card">
+            <div>
+              <span class="service-badge">Para empezar</span>
+              <h3>Landing Page Esencial</h3>
+              <div class="service-price">
+                <strong>Desde 220 €</strong>
+                <span>pago único</span>
+              </div>
+              <p class="service-desc">Una sola página rápida y elegante con servicios, horarios, mapa y botón directo a WhatsApp.</p>
+              <ul class="service-list">
+                <li>✓ Diseño moderno 100 % responsive</li>
+                <li>✓ Botones estratégicos a WhatsApp</li>
+                <li>✓ Publicación y velocidad optimizada</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-outline full-btn" data-open-quote="Landing Page Esencial">
+              Solicitar información
+            </button>
+          </article>
+
+          <article class="service-card featured">
+            <div>
+              <span class="service-badge badge-indigo">Más elegida</span>
+              <h3>Rediseño o Web Multipágina</h3>
+              <div class="service-price">
+                <strong>Desde 320 €</strong>
+                <span>pago único</span>
+              </div>
+              <p class="service-desc">Renuevo tu web antigua o creo un sitio dividido por secciones con filtros y formulario inteligente.</p>
+              <ul class="service-list">
+                <li>✓ Varias páginas o pestañas interactivas</li>
+                <li>✓ Filtros de carta, servicios o equipamiento</li>
+                <li>✓ Formulario ordenado conectado a WhatsApp</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-dark-pill full-btn" data-open-quote="Rediseño o Web Multipágina">
+              Pedir presupuesto
+            </button>
+          </article>
+
+          <article class="service-card">
+            <div>
+              <span class="service-badge">Sin comisiones</span>
+              <h3>Catálogo con Carrito WhatsApp</h3>
+              <div class="service-price">
+                <strong>Desde 390 €</strong>
+                <span>pago único</span>
+              </div>
+              <p class="service-desc">Tienda ligera sin registros donde tus clientes eligen variantes y envían su pedido a tu móvil.</p>
+              <ul class="service-list">
+                <li>✓ Selector de tamaños y vista rápida</li>
+                <li>✓ Cesta persistente sin crear cuentas</li>
+                <li>✓ Cero comisiones por venta</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-outline full-btn" data-open-quote="Catálogo con Carrito WhatsApp">
+              Consultar catálogo
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESO EN 3 PASOS -->
+    <section id="proceso" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Cómo trabajamos</span>
+          <h2>De tu idea a una web online en 3 pasos</h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-box">
+            <span class="step-num">01</span>
+            <h3>Me cuentas tu negocio</h3>
+            <p>Definimos qué necesitas mostrar y revisamos tus textos, horarios, ubicación y fotografías.</p>
+          </article>
+
+          <article class="step-box">
+            <span class="step-num">02</span>
+            <h3>Diseño y maquetación</h3>
+            <p>En pocos días te envío un enlace real para que pruebes tu web en tu propio teléfono antes de publicarla.</p>
+          </article>
+
+          <article class="step-box">
+            <span class="step-num">03</span>
+            <h3>Entrega lista para vender</h3>
+            <p>Conectamos tu dominio y tu WhatsApp para que empieces a recibir consultas desde el primer día.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANNER FINAL DE CIERRE -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>¿Listo para darle una web profesional a tu negocio?</h2>
+            <p>Escríbeme sin compromiso y te asesoro sobre qué estructura encaja mejor contigo.</p>
+          </div>
+          <button type="button" class="btn-white-pill" data-open-quote="Quiero información para mi web">
+            Hablar por WhatsApp →
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>TuNombre.web</strong> · Diseño y Desarrollo Web</div>
+      <div class="footer-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#servicios">Tarifas</a>
+        <a href="#proceso">Proceso</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE CONTACTO LIMPIO (Estilo Nexbloq + WhatsApp directo) -->
+  <div class="modal-backdrop" id="contact-backdrop"></div>
+  <div class="modal-card" id="contact-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="contact-title">
+    <button type="button" class="modal-close" id="close-contact" aria-label="Cerrar formulario">✕</button>
+    <span class="eyebrow">Contacto directo</span>
+    <h3 id="contact-title">Hablemos de tu proyecto</h3>
+    <p class="modal-sub">Completa los datos y se abrirá WhatsApp con tu consulta lista.</p>
+
+    <form id="portfolio-form" class="quote-form" novalidate>
+      <label>
+        Tu nombre *
+        <input type="text" id="q-name" placeholder="Ej. Laura Gómez" required />
+      </label>
+
+      <label>
+        Tu negocio o sector
+        <input type="text" id="q-business" placeholder="Ej. Clínica dental, gimnasio, cafetería..." />
+      </label>
+
+      <label>
+        Tipo de web que buscas
+        <select id="q-type">
+          <option value="Landing Page Esencial">Landing Page Esencial</option>
+          <option value="Rediseño o Web Multipágina">Rediseño o Web Multipágina</option>
+          <option value="Catálogo con Carrito WhatsApp">Catálogo con Carrito WhatsApp</option>
+          <option value="Quiero información para mi web">Aún no lo tengo claro</option>
+        </select>
+      </label>
+
+      <label>
+        Mensaje
+        <textarea id="q-msg" rows="3" placeholder="Cuéntame brevemente qué te gustaría lograr con tu web..."></textarea>
+      </label>
+
+      <p class="form-error" id="q-error" aria-live="polite"></p>
+
+      <button type="submit" class="btn-whatsapp-full">
+        Enviar por WhatsApp →
+      </button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
